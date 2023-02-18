@@ -1,1 +1,1 @@
-Welcome to the Credential wiki!
+Welcome to the Credential wiki
